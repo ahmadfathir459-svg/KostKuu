@@ -170,3 +170,27 @@ exports.forgotPassword = async (req, res) => {
     res.status(500).json({ success: false, message: 'Server error' });
   }
 };
+
+// POST /auth/reset-password
+exports.resetPassword = async (req, res) => {
+  try {
+    const { email, code, new_password } = req.body;
+
+    const { rows } = await query(
+      `SELECT * FROM otps WHERE target=$1 AND code=$2 AND used=false AND expires_at > NOW()
+       ORDER BY created_at DESC LIMIT 1`,
+      [email, code]
+    );
+    if (!rows.length) return res.status(400).json({ success: false, message: 'Kode OTP tidak valid atau sudah expired' });
+
+    await query('UPDATE otps SET used=true WHERE id=$1', [rows[0].id]);
+
+    const hash = await bcrypt.hash(new_password, 10);
+    await query('UPDATE users SET password=$1 WHERE email=$2', [hash, email]);
+
+    res.json({ success: true, message: 'Password berhasil direset', data: null });
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ success: false, message: 'Server error' });
+  }
+};
