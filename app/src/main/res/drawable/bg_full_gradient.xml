@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bg_full_gradient.xml — Blue → Purple → Red (V7 CTA button gradient) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:type="linear"
+        android:angle="0"
+        android:startColor="#1A4FCC"
+        android:centerColor="#6A2FCC"
+        android:endColor="#D42152" />
+    <corners android:radius="14dp" />
+</shape>

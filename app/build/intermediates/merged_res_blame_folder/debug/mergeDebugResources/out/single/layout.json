@@ -1,0 +1,162 @@
+[
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_ubah_password.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_ubah_password.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_notification.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_notification.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_dashboard_pemilik.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_dashboard_pemilik.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_chat.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_chat.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_favorite.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_favorite.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_register.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_register.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_ulasan.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_ulasan.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_pembayaran.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_pembayaran.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_home.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/item_message_incoming.xml",
+        "source": "com.kostku.app-main-6:/layout/item_message_incoming.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/shimmer_kost_row.xml",
+        "source": "com.kostku.app-main-6:/layout/shimmer_kost_row.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/item_penyewa.xml",
+        "source": "com.kostku.app-main-6:/layout/item_penyewa.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_booking.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_booking.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/activity_pemilik.xml",
+        "source": "com.kostku.app-main-6:/layout/activity_pemilik.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_login.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/bottom_sheet_filter.xml",
+        "source": "com.kostku.app-main-6:/layout/bottom_sheet_filter.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/item_kamar_pemilik.xml",
+        "source": "com.kostku.app-main-6:/layout/item_kamar_pemilik.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_search.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_search.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_profile.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_kost_detail.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_kost_detail.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_edit_profil.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_edit_profil.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/item_chat_room.xml",
+        "source": "com.kostku.app-main-6:/layout/item_chat_room.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/item_photo.xml",
+        "source": "com.kostku.app-main-6:/layout/item_photo.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/item_notification.xml",
+        "source": "com.kostku.app-main-6:/layout/item_notification.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_kelola_kamar.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_kelola_kamar.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_forgot_password.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_forgot_password.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_inbox_pemilik.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_inbox_pemilik.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_reset_password.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_reset_password.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_pengaturan.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_pengaturan.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_chat_list.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_chat_list.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/item_tagihan.xml",
+        "source": "com.kostku.app-main-6:/layout/item_tagihan.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.kostku.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/item_kost_card.xml",
+        "source": "com.kostku.app-main-6:/layout/item_kost_card.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/item_message_outgoing.xml",
+        "source": "com.kostku.app-main-6:/layout/item_message_outgoing.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_otp.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_otp.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_kamar_form.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_kamar_form.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/item_ulasan.xml",
+        "source": "com.kostku.app-main-6:/layout/item_ulasan.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/item_nearby_place.xml",
+        "source": "com.kostku.app-main-6:/layout/item_nearby_place.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/activity_auth.xml",
+        "source": "com.kostku.app-main-6:/layout/activity_auth.xml"
+    },
+    {
+        "merged": "com.kostku.app-mergeDebugResources-3:/layout/fragment_data_penyewa.xml",
+        "source": "com.kostku.app-main-6:/layout/fragment_data_penyewa.xml"
+    }
+]

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============================================================
+         KostKu V7 — Dimension Tokens
+         Matches HTML CSS: --r-xs:4px --r-sm:10px --r:16px --r-md:20px
+         --r-lg:28px --r-xl:36px
+         ============================================================ -->
+
+    <!-- CORNER RADIUS (matching --r-* tokens) -->
+    <dimen name="radius_xs">4dp</dimen>
+    <dimen name="radius_sm">10dp</dimen>
+    <dimen name="radius">16dp</dimen>
+    <dimen name="radius_md">20dp</dimen>
+    <dimen name="radius_lg">28dp</dimen>
+    <dimen name="radius_xl">36dp</dimen>
+
+    <!-- Card border radius -->
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_corner_radius_large">20dp</dimen>
+
+    <!-- Button height -->
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="button_height_sm">40dp</dimen>
+    <dimen name="button_corner_radius">14dp</dimen>
+
+    <!-- Spacing -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing">12dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">22dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+
+    <!-- Screen padding -->
+    <dimen name="screen_padding">18dp</dimen>
+
+    <!-- Text sizes -->
+    <dimen name="text_xs">10sp</dimen>
+    <dimen name="text_sm">12sp</dimen>
+    <dimen name="text_base">14sp</dimen>
+    <dimen name="text_md">16sp</dimen>
+    <dimen name="text_lg">18sp</dimen>
+    <dimen name="text_xl">20sp</dimen>
+    <dimen name="text_2xl">24sp</dimen>
+    <dimen name="text_3xl">28sp</dimen>
+
+    <!-- Component specific -->
+    <dimen name="bottom_nav_height">56dp</dimen>
+    <dimen name="header_height">60dp</dimen>
+    <dimen name="kost_card_image_height">160dp</dimen>
+    <dimen name="avatar_size">88dp</dimen>
+    <dimen name="icon_button_size">40dp</dimen>
+    <dimen name="badge_size">16dp</dimen>
+</resources>

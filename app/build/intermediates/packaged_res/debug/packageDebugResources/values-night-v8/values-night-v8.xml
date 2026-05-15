@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#1C1C26</color>
+    <color name="badge_blue_bg">#10143A</color>
+    <color name="badge_blue_text">#7AABFF</color>
+    <color name="badge_green_bg">#0A2018</color>
+    <color name="badge_green_text">#4ADB9A</color>
+    <color name="badge_pink_bg">#2A0A1A</color>
+    <color name="badge_pink_text">#FF88CC</color>
+    <color name="badge_red_bg">#2A0810</color>
+    <color name="badge_red_text">#FF6080</color>
+    <color name="divider">#34344C</color>
+    <color name="gold">#B8922A</color>
+    <color name="gold_bg">#2A2010</color>
+    <color name="gold_light">#F0C040</color>
+    <color name="red_accent">#C8102E</color>
+    <color name="red_accent_dark">#A00C24</color>
+    <color name="surface">#26263A</color>
+    <color name="surface_variant">#222230</color>
+    <color name="text_hint">#60636F</color>
+    <color name="text_primary">#DDD9D4</color>
+    <color name="text_secondary">#80838F</color>
+    <style name="Theme.KostKu" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/red_accent</item>
+        <item name="colorPrimaryVariant">@color/red_accent_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/gold</item>
+        <item name="colorSecondaryVariant">@color/gold_light</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <item name="colorTertiary">@color/gold_light</item>
+        <item name="colorOnTertiary">@color/black</item>
+
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+
+        
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="colorControlHighlight">#1AB8922A</item>
+    </style>
+    <style name="Theme.KostKu.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.KostKu</item>
+    </style>
+</resources>

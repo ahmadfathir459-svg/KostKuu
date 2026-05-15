@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============================================================
+         KostKu Premium V7 — SAPPHIRE BLUE Color System
+         Referensi: KostKu_Premium_V7.html (Light Mode)
+         ============================================================ -->
+
+    <!-- BACKGROUNDS -->
+    <color name="bg">#EEF3FF</color>
+    <color name="bg2">#E4ECFF</color>
+    <color name="bg3">#D6E2FF</color>
+    <color name="background">#EEF3FF</color>
+
+    <!-- SURFACES -->
+    <color name="surface">#FFFFFF</color>
+    <color name="surface2">#F6F9FF</color>
+    <color name="surface3">#EDF1FF</color>
+    <color name="surface_variant">#F6F9FF</color>
+
+    <!-- BORDERS -->
+    <color name="border">#C8D8FF</color>
+    <color name="border2">#A8BEFD</color>
+    <color name="divider">#C8D8FF</color>
+
+    <!-- TEXT -->
+    <color name="text_primary">#0C1445</color>
+    <color name="text_secondary">#293D7C</color>
+    <color name="text3">#5468A4</color>
+    <color name="text4">#8FA0CC</color>
+    <color name="text_hint">#8FA0CC</color>
+
+    <!-- RED ACCENT -->
+    <color name="red">#D42152</color>
+    <color name="red_accent">#D42152</color>
+    <color name="red_l">#F0365E</color>
+    <color name="red_bg">#FFF0F4</color>
+    <color name="red_bg2">#FFD6E0</color>
+    <color name="red_text">#7D0A2F</color>
+    <color name="red_accent_dark">#A0193E</color>
+
+    <!-- GOLD -->
+    <color name="gold">#B35200</color>
+    <color name="gold_l">#D96B0A</color>
+    <color name="gold_ll">#F5A623</color>
+    <color name="gold_bg">#FFF8EE</color>
+    <color name="gold_bg2">#FDECC8</color>
+    <color name="gold_text">#7A3600</color>
+    <color name="gold_light">#F5A623</color>
+
+    <!-- GREEN -->
+    <color name="green">#00875A</color>
+    <color name="green_accent">#00875A</color>
+    <color name="green_l">#00A76C</color>
+    <color name="green_bg">#EDFCF5</color>
+    <color name="green_bg2">#C6F5E2</color>
+    <color name="green_text">#005236</color>
+    <color name="green_dark">#005236</color>
+
+    <!-- BLUE -->
+    <color name="blue">#1A4FCC</color>
+    <color name="blue_primary">#1A4FCC</color>
+    <color name="blue_l">#2D6CFF</color>
+    <color name="blue_bg">#EEF3FF</color>
+    <color name="blue_bg2">#D0DCFF</color>
+    <color name="blue_text">#0E2A6E</color>
+    <color name="blue_dark">#0E2A6E</color>
+    <color name="blue_border">#C8D8FF</color>
+
+    <!-- PURPLE -->
+    <color name="purple">#6A2FCC</color>
+    <color name="purple_bg">#F4EEFF</color>
+    <color name="purple_text">#2E0080</color>
+
+    <!-- ONLINE/STATUS -->
+    <color name="online">#00A76C</color>
+
+    <!-- ORANGE -->
+    <color name="orange">#D96B0A</color>
+    <color name="orange_bg">#FFF8EE</color>
+
+    <!-- BADGE COLORS -->
+    <color name="badge_blue_bg">#EEF3FF</color>
+    <color name="badge_blue_text">#1A4FCC</color>
+    <color name="badge_green_bg">#EDFCF5</color>
+    <color name="badge_green_text">#00875A</color>
+    <color name="badge_pink_bg">#FFF0F4</color>
+    <color name="badge_pink_text">#D42152</color>
+    <color name="badge_red_bg">#FFF0F4</color>
+    <color name="badge_red_text">#D42152</color>
+
+    <!-- UTILS -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="overlay">#80000000</color>
+
+    <!-- HERO GRADIENT colors (for use as solid fallback) -->
+    <color name="hero_start">#07112E</color>
+    <color name="hero_mid">#122157</color>
+    <color name="hero_end">#1A1050</color>
+
+    <!-- BRAND GRADIENT (Red → Gold) -->
+    <color name="brand_start">#D42152</color>
+    <color name="brand_end">#F5A623</color>
+
+    <!-- ACCENT GRADIENT (Blue → Purple) -->
+    <color name="accent_start">#1A4FCC</color>
+    <color name="accent_end">#6A2FCC</color>
+
+    <!-- SHADOW tint -->
+    <color name="shadow_tint">#1A4FCC</color>
+
+    <!-- STATUS BAR -->
+    <color name="status_bar">#EEF3FF</color>
+</resources>

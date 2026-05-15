@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/pemilikDashboardFragment"
+        android:icon="@drawable/ic_home"
+        android:title="@string/dashboard" />
+
+    <item
+        android:id="@+id/kelolaKamarFragment"
+        android:icon="@drawable/ic_bed"
+        android:title="@string/nav_kelola" />
+
+    <item
+        android:id="@+id/dataPenyewaFragment"
+        android:icon="@drawable/ic_people"
+        android:title="@string/nav_penyewa" />
+
+    <item
+        android:id="@+id/pembayaranFragment"
+        android:icon="@drawable/ic_wallet"
+        android:title="@string/nav_pembayaran" />
+
+    <item
+        android:id="@+id/inboxPemilikFragment"
+        android:icon="@drawable/ic_chat"
+        android:title="@string/nav_inbox" />
+
+</menu>

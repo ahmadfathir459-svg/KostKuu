@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bg_hero_gradient.xml — matches --hero-gradient from V7 HTML -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:type="linear"
+        android:angle="145"
+        android:startColor="#07112E"
+        android:centerColor="#122157"
+        android:endColor="#1A1050" />
+</shape>

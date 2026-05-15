@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="20dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Filter Pencarian" android:textSize="18sp" android:textStyle="bold"
+        android:textColor="@color/text_primary" android:gravity="center" android:layout_marginBottom="16dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="12dp">
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:hint="Harga Min (Rp)"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox.Dense"
+            android:layout_marginEnd="8dp">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etMinPrice"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="number"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:hint="Harga Max (Rp)"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox.Dense">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etMaxPrice"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="number"/>
+        </com.google.android.material.textfield.TextInputLayout>
+    </LinearLayout>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Tipe Kost" android:textSize="13sp" android:textStyle="bold"
+        android:textColor="@color/text_primary" android:layout_marginBottom="8dp"/>
+    <RadioGroup android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="16dp">
+        <RadioButton android:id="@+id/rbSemua" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="Semua" android:checked="true"/>
+        <RadioButton android:id="@+id/rbPutra" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1" android:text="Putra"/>
+        <RadioButton android:id="@+id/rbPutri" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1" android:text="Putri"/>
+        <RadioButton android:id="@+id/rbCampur" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1" android:text="Campur"/>
+    </RadioGroup>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Fasilitas" android:textSize="13sp" android:textStyle="bold"
+        android:textColor="@color/text_primary" android:layout_marginBottom="8dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="16dp">
+        <CheckBox android:id="@+id/cbAC" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1" android:text="AC"/>
+        <CheckBox android:id="@+id/cbWifi" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1" android:text="WiFi"/>
+        <CheckBox android:id="@+id/cbKmDalam" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1" android:text="KM Dalam"/>
+        <CheckBox android:id="@+id/cbParkir" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1" android:text="Parkir"/>
+        <CheckBox android:id="@+id/cbDapur" android:layout_width="0dp"
+            android:layout_height="wrap_content" android:layout_weight="1" android:text="Dapur"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnResetFilter"
+            android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+            android:text="Reset" style="@style/Widget.Material3.Button.OutlinedButton"
+            app:cornerRadius="12dp" android:layout_marginEnd="8dp"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnApplyFilter"
+            android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+            android:text="Terapkan" app:cornerRadius="12dp"/>
+    </LinearLayout>
+</LinearLayout>

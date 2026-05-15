@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bg_accent_gradient.xml — matches --accent-gradient: Blue → Purple -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:type="linear"
+        android:angle="0"
+        android:startColor="#1A4FCC"
+        android:endColor="#6A2FCC" />
+    <corners android:radius="14dp" />
+</shape>

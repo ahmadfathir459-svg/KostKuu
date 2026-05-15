@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_pemilik"
+    app:startDestination="@id/pemilikDashboardFragment">
+
+    <!-- ── DASHBOARD ── -->
+    <fragment
+        android:id="@+id/pemilikDashboardFragment"
+        android:name="com.kostku.app.ui.pemilik.dashboard.PemilikDashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dashboard_pemilik">
+
+        <action android:id="@+id/action_dashboard_to_kelola"
+            app:destination="@id/kelolaKamarFragment"
+            app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right" />
+
+        <action android:id="@+id/action_dashboard_to_penyewa"
+            app:destination="@id/dataPenyewaFragment"
+            app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right" />
+
+        <action android:id="@+id/action_dashboard_to_pembayaran"
+            app:destination="@id/pembayaranFragment"
+            app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right" />
+
+        <action android:id="@+id/action_dashboard_to_inbox"
+            app:destination="@id/inboxPemilikFragment"
+            app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right" />
+
+        <action android:id="@+id/action_dashboard_to_ulasan"
+            app:destination="@id/ulasanFragment"
+            app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right" />
+
+        <action android:id="@+id/action_dashboard_to_pengaturan"
+            app:destination="@id/pengaturanPemilikFragment"
+            app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <!-- ── KELOLA KAMAR ── -->
+    <fragment
+        android:id="@+id/kelolaKamarFragment"
+        android:name="com.kostku.app.ui.pemilik.kelola.KelolaKamarFragment"
+        android:label="Kelola Kamar"
+        tools:layout="@layout/fragment_kelola_kamar">
+
+        <action android:id="@+id/action_kelola_to_form"
+            app:destination="@id/kelolKamarFormFragment"
+            app:enterAnim="@anim/slide_in_up"
+            app:popExitAnim="@anim/slide_out_down" />
+    </fragment>
+
+    <!-- ── FORM KAMAR ── -->
+    <fragment
+        android:id="@+id/kelolKamarFormFragment"
+        android:name="com.kostku.app.ui.pemilik.kelola.KamarFormFragment"
+        android:label="Tambah/Edit Kamar"
+        tools:layout="@layout/fragment_kamar_form">
+
+        <argument android:name="kamarId" app:argType="string" android:defaultValue="" />
+    </fragment>
+
+    <!-- ── DATA PENYEWA ── -->
+    <fragment
+        android:id="@+id/dataPenyewaFragment"
+        android:name="com.kostku.app.ui.pemilik.penyewa.DataPenyewaFragment"
+        android:label="Data Penyewa"
+        tools:layout="@layout/fragment_data_penyewa" />
+
+    <!-- ── PEMBAYARAN ── -->
+    <fragment
+        android:id="@+id/pembayaranFragment"
+        android:name="com.kostku.app.ui.pemilik.pembayaran.PembayaranFragment"
+        android:label="Pembayaran"
+        tools:layout="@layout/fragment_pembayaran" />
+
+    <!-- ── INBOX PEMILIK ── -->
+    <fragment
+        android:id="@+id/inboxPemilikFragment"
+        android:name="com.kostku.app.ui.pemilik.inbox.InboxPemilikFragment"
+        android:label="Pesan Masuk"
+        tools:layout="@layout/fragment_inbox_pemilik">
+
+        <action android:id="@+id/action_inbox_to_chat"
+            app:destination="@id/pemilikChatDetailFragment"
+            app:enterAnim="@anim/slide_in_right" app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left" app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <!-- ── PEMILIK CHAT DETAIL ── -->
+    <fragment
+        android:id="@+id/pemilikChatDetailFragment"
+        android:name="com.kostku.app.ui.chat.ChatDetailFragment"
+        android:label="Chat"
+        tools:layout="@layout/fragment_chat">
+
+        <argument android:name="kostId" app:argType="string" android:defaultValue="" />
+        <argument android:name="ownerId" app:argType="string" android:defaultValue="" />
+        <argument android:name="roomId" app:argType="string" android:defaultValue="" />
+    </fragment>
+
+    <!-- ── ULASAN ── -->
+    <fragment
+        android:id="@+id/ulasanFragment"
+        android:name="com.kostku.app.ui.pemilik.ulasan.UlasanFragment"
+        android:label="Ulasan"
+        tools:layout="@layout/fragment_ulasan" />
+
+    <!-- ── PENGATURAN ── -->
+    <fragment
+        android:id="@+id/pengaturanPemilikFragment"
+        android:name="com.kostku.app.ui.pemilik.pengaturan.PengaturanFragment"
+        android:label="Pengaturan"
+        tools:layout="@layout/fragment_pengaturan" />
+
+</navigation>

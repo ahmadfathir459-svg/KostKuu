@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- V7 premium gradient: Blue → Purple → Red -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:type="linear"
+        android:angle="135"
+        android:startColor="#1A4FCC"
+        android:centerColor="#6A2FCC"
+        android:endColor="#D42152" />
+    <corners android:radius="16dp" />
+</shape>

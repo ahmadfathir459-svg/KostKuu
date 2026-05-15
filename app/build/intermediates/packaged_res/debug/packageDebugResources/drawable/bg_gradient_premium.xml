@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gold gradient: dipakai untuk elemen premium/CTA booking -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:startColor="#C8102E"
+        android:endColor="#B8922A"
+        android:angle="90" />
+    <corners android:radius="14dp" />
+</shape>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/background">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:background="@color/surface"
+        android:paddingStart="16dp" android:paddingEnd="16dp"
+        android:paddingTop="12dp" android:paddingBottom="8dp" android:elevation="2dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="👥 Data Penyewa" android:textSize="18sp" android:textStyle="bold"
+            android:textColor="@color/text_primary" android:layout_marginBottom="8dp"/>
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent"
+            android:layout_height="48dp" style="@style/Widget.Material3.TextInputLayout.OutlinedBox.Dense"
+            app:startIconDrawable="@drawable/ic_search" android:layout_marginBottom="8dp">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etSearch"
+                android:layout_width="match_parent" android:layout_height="match_parent"
+                android:hint="Cari nama, nomor HP, atau kamar..." android:inputType="text"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:scrollbars="none">
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <com.google.android.material.chip.Chip android:id="@+id/chipSemua"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Semua" android:checked="true"
+                    style="@style/Widget.Material3.Chip.Filter" android:layout_marginEnd="6dp"/>
+                <com.google.android.material.chip.Chip android:id="@+id/chipAktif"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="✅ Aktif" style="@style/Widget.Material3.Chip.Filter"
+                    android:layout_marginEnd="6dp"/>
+                <com.google.android.material.chip.Chip android:id="@+id/chipExpired"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="⏰ Expired" style="@style/Widget.Material3.Chip.Filter"/>
+            </LinearLayout>
+        </HorizontalScrollView>
+    </LinearLayout>
+    <TextView android:id="@+id/tvCount" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:padding="12dp"
+        android:textSize="12sp" android:textColor="@color/text_secondary"/>
+    <ProgressBar android:id="@+id/progressBar" android:layout_width="match_parent"
+        android:layout_height="3dp" style="@style/Widget.Material3.LinearProgressIndicator"
+        android:indeterminate="true" android:visibility="gone"/>
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@+id/swipeRefresh"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvPenyewa"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:padding="8dp" android:clipToPadding="false"/>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <TextView android:id="@+id/tvEmpty" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Belum ada data penyewa"
+        android:gravity="center" android:textColor="@color/text_secondary"
+        android:padding="48dp" android:visibility="gone"/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnTambahPenyewa"
+        android:layout_width="match_parent" android:layout_height="48dp"
+        android:text="+ Tambah Penyewa" android:layout_margin="16dp"
+        style="@style/Widget.Material3.Button.OutlinedButton" app:cornerRadius="12dp"/>
+</LinearLayout>

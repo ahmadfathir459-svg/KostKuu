@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        KostKu Premium V7 — Sapphire Blue Theme
+        Referensi: KostKu_Premium_V7.html
+        Primary: #1A4FCC (Blue) | Accent: #D42152 (Red) | Gold: #F5A623
+    -->
+    <style name="Theme.KostKu" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary: Sapphire Blue -->
+        <item name="colorPrimary">@color/blue</item>
+        <item name="colorPrimaryVariant">@color/blue_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary: Red Accent -->
+        <item name="colorSecondary">@color/red_accent</item>
+        <item name="colorSecondaryVariant">@color/red_l</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Tertiary: Gold -->
+        <item name="colorTertiary">@color/gold_ll</item>
+        <item name="colorOnTertiary">@color/black</item>
+
+        <!-- Surface -->
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/surface2</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+
+        <!-- Background -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+
+        <!-- Error -->
+        <item name="colorError">@color/red_accent</item>
+        <item name="colorOnError">@color/white</item>
+
+        <!-- Status Bar: Sapphire Blue bg -->
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- Navigation Bar -->
+        <item name="android:navigationBarColor">@color/surface</item>
+
+        <!-- Font: Plus Jakarta Sans -->
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+
+        <!-- Shape: rounded corners matching HTML --r: 16px, --r-md: 20px -->
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.KostKu.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.KostKu.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.KostKu.Large</item>
+
+        <!-- Ripple: blue subtle -->
+        <item name="colorControlHighlight">#1A1A4FCC</item>
+
+        <!-- Text input style -->
+        <item name="textInputStyle">@style/Widget.KostKu.TextInputLayout</item>
+    </style>
+
+    <!-- ============================================
+         SHAPE APPEARANCES
+         ============================================ -->
+    <style name="ShapeAppearance.KostKu.Small" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">10dp</item>
+    </style>
+    <style name="ShapeAppearance.KostKu.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+    <style name="ShapeAppearance.KostKu.Large" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <!-- ============================================
+         SPLASH
+         ============================================ -->
+    <style name="Theme.KostKu.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/hero_start</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.KostKu</item>
+    </style>
+
+    <!-- ============================================
+         BOTTOM SHEET
+         ============================================ -->
+    <style name="Theme.KostKu.BottomSheet" parent="Theme.Material3.DayNight.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.KostKu.BottomSheet</item>
+    </style>
+    <style name="Widget.KostKu.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="shapeAppearance">@style/ShapeAppearance.KostKu.BottomSheet</item>
+        <item name="android:background">@color/surface</item>
+    </style>
+    <style name="ShapeAppearance.KostKu.BottomSheet" parent="ShapeAppearance.Material3.Corner.Large">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">24dp</item>
+        <item name="cornerSizeTopRight">24dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <!-- ============================================
+         CARD — Premium elevated (shadow-md equiv)
+         ============================================ -->
+    <style name="Widget.KostKu.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">3dp</item>
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="strokeColor">@color/border</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <!-- ============================================
+         CHIP
+         ============================================ -->
+    <style name="Widget.KostKu.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipCornerRadius">20dp</item>
+        <item name="chipBackgroundColor">@color/surface</item>
+        <item name="chipStrokeColor">@color/border</item>
+        <item name="chipStrokeWidth">1.5dp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="chipMinHeight">34dp</item>
+    </style>
+    <style name="Widget.KostKu.Chip.Selected" parent="Widget.KostKu.Chip">
+        <item name="chipBackgroundColor">@color/blue_bg2</item>
+        <item name="chipStrokeColor">@color/blue</item>
+        <item name="android:textColor">@color/blue</item>
+    </style>
+
+    <!-- ============================================
+         BUTTONS
+         ============================================ -->
+    <!-- Primary: Sapphire Blue gradient -->
+    <style name="Widget.KostKu.Button.Primary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/blue</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+
+    <!-- Accent: Brand Red -->
+    <style name="Widget.KostKu.Button.Accent" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/red_accent</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Outlined: Blue border -->
+    <style name="Widget.KostKu.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/blue</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="android:textColor">@color/blue</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+    </style>
+
+    <!-- ============================================
+         TEXT INPUT — Outlined with blue focus
+         ============================================ -->
+    <style name="Widget.KostKu.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxStrokeColor">@color/border</item>
+        <item name="boxStrokeWidth">1.5dp</item>
+        <item name="hintTextColor">@color/text3</item>
+        <item name="boxBackgroundColor">@color/surface</item>
+    </style>
+
+    <!-- ============================================
+         TEXT APPEARANCE
+         ============================================ -->
+    <style name="TextAppearance.KostKu.Headline" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.KostKu.Price" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:textColor">@color/red_accent</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.KostKu.Label" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:textColor">@color/text3</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+</resources>

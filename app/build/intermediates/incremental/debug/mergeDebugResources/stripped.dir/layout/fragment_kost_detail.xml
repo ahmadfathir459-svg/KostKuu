@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/background">
+    <ProgressBar android:id="@+id/progressBar" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_gravity="center" android:visibility="gone"/>
+    <ScrollView android:id="@+id/contentGroup" android:layout_width="match_parent"
+        android:layout_height="match_parent" android:visibility="gone">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <!-- Photo ViewPager -->
+            <FrameLayout android:layout_width="match_parent" android:layout_height="250dp">
+                <androidx.viewpager2.widget.ViewPager2 android:id="@+id/viewPagerPhotos"
+                    android:layout_width="match_parent" android:layout_height="match_parent"/>
+                <ImageButton android:id="@+id/btnBack" android:layout_width="40dp" android:layout_height="40dp"
+                    android:layout_margin="12dp" android:src="@drawable/ic_arrow_back"
+                    android:background="@drawable/bg_circle_overlay" android:padding="8dp"
+                    android:contentDescription="Kembali"/>
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_gravity="top|end" android:layout_margin="12dp" android:orientation="horizontal">
+                    <ImageButton android:id="@+id/btnFavorite" android:layout_width="40dp"
+                        android:layout_height="40dp" android:src="@drawable/ic_heart_outline"
+                        android:background="@drawable/bg_circle_overlay" android:padding="8dp"
+                        android:contentDescription="Favorit" android:layout_marginEnd="8dp"/>
+                    <ImageButton android:id="@+id/btnShare" android:layout_width="40dp"
+                        android:layout_height="40dp" android:src="@drawable/ic_share"
+                        android:background="@drawable/bg_circle_overlay" android:padding="8dp"
+                        android:contentDescription="Bagikan"/>
+                </LinearLayout>
+                <com.tbuonomo.viewpagerdotsindicator.WormDotsIndicator android:id="@+id/dotsIndicator"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="8dp"
+                    app:dotsColor="@color/white" app:selectedDotColor="@color/blue_primary"/>
+            </FrameLayout>
+            <!-- Info Card -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:background="@color/surface" android:padding="16dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView android:id="@+id/tvType" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="Putra"
+                        android:textSize="11sp" android:textColor="@color/white"
+                        android:background="@drawable/bg_badge_blue"
+                        android:paddingStart="8dp" android:paddingEnd="8dp"
+                        android:paddingTop="3dp" android:paddingBottom="3dp"
+                        android:layout_marginEnd="8dp"/>
+                    <TextView android:id="@+id/tvSize" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="3x4 m²"
+                        android:textSize="12sp" android:textColor="@color/text_secondary"/>
+                </LinearLayout>
+                <TextView android:id="@+id/tvTitle" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="Nama Kost"
+                    android:textSize="20sp" android:textStyle="bold"
+                    android:textColor="@color/text_primary" android:layout_marginTop="8dp"/>
+                <TextView android:id="@+id/tvAddress" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="Alamat"
+                    android:textSize="13sp" android:textColor="@color/text_secondary" android:layout_marginTop="4dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:layout_marginTop="8dp">
+                    <ImageView android:layout_width="16dp" android:layout_height="16dp"
+                        android:src="@drawable/ic_star" app:tint="@color/yellow"/>
+                    <TextView android:id="@+id/tvRating" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="4.8"
+                        android:textSize="14sp" android:textStyle="bold"
+                        android:textColor="@color/text_primary" android:layout_marginStart="4dp"/>
+                    <TextView android:id="@+id/tvReviewCount" android:layout_width="0dp"
+                        android:layout_weight="1" android:layout_height="wrap_content"
+                        android:text="(24 ulasan)" android:textSize="12sp"
+                        android:textColor="@color/text_secondary" android:layout_marginStart="4dp"/>
+                    <TextView android:id="@+id/tvPrice" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="Rp 500.000/bulan"
+                        android:textSize="16sp" android:textStyle="bold" android:textColor="@color/blue_primary"/>
+                </LinearLayout>
+            </LinearLayout>
+            <!-- Video Tour -->
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnVideoTour"
+                android:layout_width="match_parent" android:layout_height="48dp"
+                android:layout_margin="16dp" android:text="▶ Tonton Video Tur 360°"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                app:cornerRadius="12dp" android:visibility="gone"/>
+            <!-- Description -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Deskripsi" android:textSize="15sp" android:textStyle="bold"
+                    android:textColor="@color/text_primary" android:layout_marginBottom="8dp"/>
+                <TextView android:id="@+id/tvDescription" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="Deskripsi kost"
+                    android:textSize="13sp" android:textColor="@color/text_secondary" android:lineSpacingExtra="4dp"/>
+            </LinearLayout>
+            <!-- Facilities -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="16dp"
+                android:paddingBottom="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Fasilitas" android:textSize="15sp" android:textStyle="bold"
+                    android:textColor="@color/text_primary" android:layout_marginBottom="8dp"/>
+                <com.google.android.material.chip.ChipGroup android:id="@+id/chipGroupFacilities"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            </LinearLayout>
+            <!-- Owner Info -->
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp" android:layout_marginBottom="16dp"
+                app:cardCornerRadius="12dp" app:cardElevation="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:padding="12dp">
+                    <de.hdodenhof.circleimageview.CircleImageView android:id="@+id/ivOwnerAvatar"
+                        android:layout_width="48dp" android:layout_height="48dp"
+                        android:src="@drawable/ic_person"/>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical"
+                        android:layout_marginStart="12dp">
+                        <TextView android:id="@+id/tvOwnerName" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="Nama Pemilik"
+                            android:textSize="14sp" android:textStyle="bold" android:textColor="@color/text_primary"/>
+                        <TextView android:id="@+id/tvOwnerResponseTime" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="Respon: cepat"
+                            android:textSize="12sp" android:textColor="@color/text_secondary"/>
+                        <TextView android:id="@+id/tvOwnerOnline" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="🟢 Online"
+                            android:textSize="11sp" android:textColor="@color/green_accent" android:visibility="gone"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <!-- Nearby Places -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="16dp"
+                android:paddingBottom="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Tempat Terdekat" android:textSize="15sp" android:textStyle="bold"
+                    android:textColor="@color/text_primary" android:layout_marginBottom="8dp"/>
+                <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvNearby"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"/>
+            </LinearLayout>
+            <!-- Similar Kost -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="16dp"
+                android:paddingBottom="100dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Kost Serupa" android:textSize="15sp" android:textStyle="bold"
+                    android:textColor="@color/text_primary" android:layout_marginBottom="8dp"/>
+                <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvSimilar"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <!-- Bottom Action Bar -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="bottom" android:orientation="horizontal"
+        android:background="@color/surface" android:padding="12dp" android:elevation="8dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnHubungiPemilik"
+            android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+            android:text="💬 Hubungi Pemilik" android:textSize="13sp"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            app:cornerRadius="12dp" android:layout_marginEnd="8dp"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnJadwalSurvei"
+            android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+            android:text="📅 Jadwal Survei" android:textSize="13sp" app:cornerRadius="12dp"/>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
